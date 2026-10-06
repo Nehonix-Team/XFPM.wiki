@@ -1,4 +1,4 @@
-<img width="1101" height="587" alt="image" src="<img width="1101" height="587" alt="666878012-5a59d0ca-7d3f-42e4-8d4d-7cfba3a031eb" src="https://github.com/user-attachments/assets/c4b2f448-55ce-49c5-8aa4-3e2839bc7f80" />" />
+<img width="1101" height="587" alt="666878012-5a59d0ca-7d3f-42e4-8d4d-7cfba3a031eb" src="https://github.com/user-attachments/assets/c4b2f448-55ce-49c5-8aa4-3e2839bc7f80" />
 
 ## Error Summary
 When attempting to execute a XyPriss server instance directly (e.g., using `node`, `ts-node`, or standard package runners), the application crashes immediately with a **Critical Security Violation / Emergency** payload.
