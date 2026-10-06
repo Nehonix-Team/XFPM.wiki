@@ -45,5 +45,5 @@ xfpm upgrade -f
 
 The documentation and underlying codebase adhere to a strict set of system guidelines to ensure long-term consistency.
 
-* **Licensing Compliance:** Contributions, project expansions, and custom integrations are fully governed under the Nehonix Open Source License (NOSL).
+* **Licensing Compliance:** Contributions, project expansions, and custom integrations are fully governed under the [Nehonix Open Source License (NOSL)] (https://dll.nehonix.com/licenses/NOSL/v2).
 * **Bug Tracking and Inquiries:** If you uncover an infrastructure limitation or runtime error, report it directly within the main [XFPM Issues Board](https://github.com/Nehonix-Team/XFPM/issues) or mail us via [git@team.nehonix.com](mailto:git@team.nehonix.com).
