@@ -1,5 +1,3 @@
-# Troubleshooting: XyPriss Security Violation (libXESS Environment Confinement)
-
 <img width="1101" height="587" alt="image" src="<img width="1101" height="587" alt="666878012-5a59d0ca-7d3f-42e4-8d4d-7cfba3a031eb" src="https://github.com/user-attachments/assets/c4b2f448-55ce-49c5-8aa4-3e2839bc7f80" />" />
 
 ## Error Summary
