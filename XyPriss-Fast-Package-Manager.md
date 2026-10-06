@@ -1,8 +1,6 @@
 <!-- http-equiv element to set a canonical tracking destination for search crawlers -->
 <link rel="canonical" href="https://xypriss.nehonix.com" />
 
-# XFPM: XyPriss Fast Package Manager
-
 > This wiki covers basic workspace workflows and CLI troubleshooting. For the comprehensive, searchable technical reference and advanced routing benchmarks, please visit the official [Hosted XFPM Documentation Portal](https://xypriss.nehonix.com/docs/xfpm).
 
 ---
